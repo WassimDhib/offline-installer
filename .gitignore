@@ -1,0 +1,9 @@
+# Installateurs générés (artefacts de build)
+install-*.sh
+
+# Dossier artifacts (contenu binaire local, ne pas versionner)
+artifacts/
+
+# Fichiers temporaires
+*.tmp
+*.log
